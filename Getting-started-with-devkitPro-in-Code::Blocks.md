@@ -1,0 +1,51 @@
+Source article [here](https://whatroidoes.wordpress.com/2014/01/09/nds-development-tutorial-how-to-use-devkitpro-with-codeblocks-and-debug-with-insight/). The following article shows step by step how to arrange the setup to use the devkitARM compiler inside Code::Blocks IDE. It is assumed that you have already installed Code::Blocks on your Windows device. The following instructions were tested on Code::Blocks 20.03.
+
+## Set up your compiler
+
+
+ **1. First, identify your devkitPro installation path.** If you run into problems while following these stepts, make sure devkitPro isn't installed in a system directory (like `C:\Program Files`), which could be the reason of some failures in running the compiler. In the following, it is assumed that devkitPro is installed in `C:\` directory.
+
+ **2. Check devkitPro and devkitARM are declared in the System Variables list.** This is crucial because your programs will not run if `%PATH%` is not set up correctly. To check your `%PATH%`, do the following:
+
+
+&nbsp;&nbsp;&nbsp;&nbsp; **a. Open File Explorer. Right click on the PC icon and in the context menu choose Properties.**
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-PC-Properties.png" alt="Explorer, PC->Properties"/>
+</p>
+
+A window containing information about your PC will appear.
+
+&nbsp;&nbsp;&nbsp;&nbsp; **b. Click Advanced system settings in the left column of the window.**
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Advanced-settings.png" alt="Advanced system settings"/>
+</p>
+
+&nbsp;&nbsp;&nbsp;&nbsp; **c. Click `Environment variables` in the System Properties menu.**
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-System-Properties.png" alt="System Properties"/>
+</p>
+
+&nbsp;&nbsp;&nbsp;&nbsp; **d. Look for `DEVKITPRO` and `DEVKITARM` in the System Properties menu.**
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Env-Vars.png" alt="Environment vars"/>
+</p>
+
+**Note: If you cannot find DEVKITARM and DEVKITPRO among the system variables, try uninstalling and reinstalling devkitPro.**
+
+**3. Launch Code::Blocks, go to Settings menu, then click Compiler...**
+
+**4. In the Compiler Settings window, make sure `GNU GCC Compiler` is the selected compiler, then click the `Copy` button below**
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Copy-Compiler.png" alt="Copy Compiler"/>
+</p>
+
+**5. A popup window will show requesting you to enter a new name for our compiler. Enter "devkitARM NDS Compiler" or any name you want to give to your compiler.**
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Add-New-Compiler.png" alt="Add New Compiler"/>
+</p>
+
