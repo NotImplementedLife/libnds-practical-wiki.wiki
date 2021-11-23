@@ -143,3 +143,13 @@ Now you can create NDS project from template by following the steps: File -> New
 | devkitARM_NDS_Template.elf | ARM9 binary image.                                           |
 | devkitARM_NDS_Template.nds | Final NDS executable ROM, obtained by linking the ARM9 binary image to the ARM7 binary image implicitely provided by devkitARM |
 
+
+Now you can run the `.nds` file in your favorite emulator to finally see the result.
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-desmume.png" alt="Project Properties"/>
+</p>
+
+
+
+
