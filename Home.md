@@ -1,4 +1,8 @@
 Welcome to the libnds practical wiki!
 
 This wiki is meant to put all the available Nintendo DS development resources together for those who want to learn DS programming and have no idea where to start from.
+
 This wiki includes details about hardware, explained code and examples. It also contains information about the devkitPro's libnds and its dependencies exposed in a more formal way than the original documentation.
+
+For completion reason, but also for backup purposes, this wiki may reference and reproduce other sources related to DS programming. This may spare one from having to try his luck on _archive.org_ hoping to find what is needed. All the tutorial are personally tested before being added to this wiki. 
+
