@@ -1,6 +1,6 @@
 _Note: this is a work-in-progress project and may be incomplete at the moment of reading. Please stay tuned for the upcoming updates._
 
-_Note 2: The facts in this wiki are presented according to my own experience and my explanations may sometimes be incomplete or not illustrate the technical truth. An expert's opinion would be appreciated._
+_Note 2: The facts in this wiki are presented according to my own experience and my explanations may sometimes be incomplete or not totally illustrate the technical truth. An expert's opinion would be appreciated._
 
 Welcome to the libnds practical wiki!
 
