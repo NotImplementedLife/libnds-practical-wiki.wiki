@@ -49,3 +49,21 @@ A window containing information about your PC will appear.
 <img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Add-New-Compiler.png" alt="Add New Compiler"/>
 </p>
 
+**6. Now click Ok. A dialog will be shown saying `The new compiler has been added! Don't forget to update the "Toolchain executables" page...`. Click Ok once more.**
+
+**7. Now in the compiler settings, make sure your selected compiler is now `devkitARM NDS Compiler` (or your custom compiler name). Click the `Toolchain executables` tab below. Now update the fields with the following information:
+
+| Field                                  | Value                            |
+| -------------------------------------- | -------------------------------- |
+| Compiler's installation directory      | `C:\devkitPro\devkitARM\bin`     |
+| C Compiler                             | `arm-none-eabi-gcc.exe`          |
+| C++ Compiler                           | `arm-none-eabi-c++.exe`          |
+| Linker for dynamic libs                | `arm-none-eabi-c++.exe`          |
+| Linker for static libs                 | `arm-none-eabi-ar.exe`           |
+| Make program                           | `make.exe`                       |
+
+Now go to the `Additional Paths` tab and add `C:\devkitPro\devkitARM\bin` 
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Toolchain.png" alt="Set compiler paths"/>
+</p>
