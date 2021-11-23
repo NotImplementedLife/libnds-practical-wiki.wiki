@@ -114,7 +114,7 @@ Now all you have to do is define the build directives.
 </p>
 
 **7. In the Code::Blocks menu, go to Project -> Build options. Make sure the selected compiler is set to `devkitARM NDS Compiler`. **
-**8. Go to `"Make" commands` tab and type in the following:
+**8. Go to `"Make" commands` tab and type in the following:**
 
 | Field                                  | Value                        |
 | -------------------------------------- | ---------------------------- |
@@ -122,4 +122,24 @@ Now all you have to do is define the build directives.
 | Compile single file                    | `$make -f $makefile`         |
 | Clean project/target                   | `$make -f $makefile clean`   |
 | Ask if rebuild is needed               | `$make -q -f $makefile clean`|
+
+Click Ok.
+
+**9. And now, the moment of truth! You'll test your project to see if it compiles before saving it as template. Make sure `devkitARM_NDS_Template` is selected in your Workspace and hit `F9` (or `[Fn]+F9` depending on your keyboard settings).**
+
+You shouldn't get any errors at this point. A dialog may appear saying "It seems that this project has not been built yet". Just click Cancel.
+
+If everything went well so far, you can go to step 10. 
+
+**10. In order to save the template, go to menu File -> Save project as template... . Enter a name to your template (you could leave it as it is) and click Ok. A dialog could appear saying that the template was saved successfully.**
+
+Now you can create NDS project from template by following the steps: File -> New -> From Template -> debkitARM_NDS_Template -> Go. You will be asked to choose your project directory (Be careful, choose an empty directory, because Code::Blocks would not make a special directory for projects created from template!). You can give a name to your project. Click Ok, and you are good to go.
+
+**11. Let's analyze the consequences of step 9. In the project directory you will find some new files:**
+
+| Name                       | Description                                                  |
+| -------------------------- | ------------------------------------------------------------ |
+| build/                     | Object files and other building process redundancies         |
+| devkitARM_NDS_Template.elf | ARM9 binary image.                                           |
+| devkitARM_NDS_Template.nds | Final NDS executable ROM, obtained by linking the ARM9 binary image to the ARM7 binary image implicitely provided by devkitARM |
 
