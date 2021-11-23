@@ -105,3 +105,21 @@ devkitARM_NDS_Template
 <img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Workspace.png" alt="Workspace"/>
 </p>
 
+Now all you have to do is define the build directives.
+
+**6. In the Code::Blocks menu, go to Project -> Properties. Check "This is a custom Makefile". Set the Execution Directory to `${PROJECT_DIR}`. Then click Ok.**
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Proj-Props.png" alt="Project Properties"/>
+</p>
+
+**7. In the Code::Blocks menu, go to Project -> Build options. Make sure the selected compiler is set to `devkitARM NDS Compiler`. **
+**8. Go to `"Make" commands` tab and type in the following:
+
+| Field                                  | Value                        |
+| -------------------------------------- | ---------------------------- |
+| Build project/target                   | `$make -f $makefile`         |
+| Compile single file                    | `$make -f $makefile`         |
+| Clean project/target                   | `$make -f $makefile clean`   |
+| Ask if rebuild is needed               | `$make -q -f $makefile clean`|
+
