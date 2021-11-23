@@ -1,0 +1,7 @@
+- [libnds documentation](https://libnds.devkitpro.org/)
+- [NDS examples](https://github.com/devkitPro/nds-examples)
+- [GBATEK](https://problemkaputt.de/gbatek.htm) reference sheets
+- [double.nz](http://double.nz/nintendo_ds/) tutorials
+- [Patater](https://patater.com/files/projects/manual/manual.html) tutorial
+- [mtheall](https://github.com/mtheall)'s [Banks Selector](https://mtheall.com/banks.html) & [VRAM Allocation Viewer](https://mtheall.com/vram.html)
+- [A guide to homebrew development for the Nintendo DS](http://osdl.sourceforge.net/main/documentation/misc/nintendo-DS/homebrew-guide/HomebrewForDS.html)
