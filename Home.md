@@ -6,3 +6,4 @@ This wiki includes details about hardware, explained code and examples. It also 
 
 For completion reason, but also for backup purposes, this wiki may reference and reproduce other sources related to DS programming. This may spare one from having to try his luck on _archive.org_ hoping to find what is needed. All the tutorial are personally tested before being added to this wiki. Check the [NDS programming-related pages/resources](https://github.com/NotImplementedLife/libnds-practical-wiki/wiki/NDS-programming-related-pages-resources) for more information.
 
+All the environment-related explanations are available only on Windows machines. It will probably be support for other OS-es in the future but it is not guranteed.
