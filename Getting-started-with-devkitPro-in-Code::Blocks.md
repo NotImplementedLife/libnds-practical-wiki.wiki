@@ -2,7 +2,6 @@ Source article [here](https://whatroidoes.wordpress.com/2014/01/09/nds-developme
 
 ## Set up your compiler
 
-
  **1. First, identify your devkitPro installation path.** If you run into problems while following these stepts, make sure devkitPro isn't installed in a system directory (like `C:\Program Files`), which could be the reason of some failures in running the compiler. In the following, it is assumed that devkitPro is installed in `C:\` directory.
 
  **2. Check devkitPro and devkitARM are declared in the System Variables list.** This is crucial because your programs will not run if `%PATH%` is not set up correctly. To check your `%PATH%`, do the following:
@@ -55,15 +54,40 @@ A window containing information about your PC will appear.
 
 | Field                                  | Value                            |
 | -------------------------------------- | -------------------------------- |
-| Compiler's installation directory      | `C:\devkitPro\devkitARM\bin`     |
+| Compiler's installation directory      | `C:\devkitPro\devkitARM\bin`\*   |
 | C Compiler                             | `arm-none-eabi-gcc.exe`          |
 | C++ Compiler                           | `arm-none-eabi-c++.exe`          |
 | Linker for dynamic libs                | `arm-none-eabi-c++.exe`          |
 | Linker for static libs                 | `arm-none-eabi-ar.exe`           |
 | Make program                           | `make.exe`                       |
 
+ > \* In the [source page](https://whatroidoes.wordpress.com/2014/01/09/nds-development-tutorial-how-to-use-devkitpro-with-codeblocks-and-debug-with-insight/), the compiler's installation directory is `c:\devkitPro\msys`. However, my setup worked with the path specified in the table. If you are experimenting issues with one of the following settings, it's worth trying the other one.
+
 Now go to the `Additional Paths` tab and add `C:\devkitPro\devkitARM\bin` 
 
 <p align="center">
 <img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Toolchain.png" alt="Set compiler paths"/>
 </p>
+
+**7. Finally, in the compiler settings window, click the Ok button from the bottom right.**
+
+
+ Now you have set your NDS compiler. Let's see how we can put it to work.
+
+## Set up your compiler
+
+**1. Create a new Code::Blocks blank project (File -> New -> Project -> Empty project). Click Next to skip the welcome page if it appears.**
+**2. Choose a project title and a project path of your choice. Then, click Next.** 
+> Make sure the project title does not contain any white spaces, otherwise you could run into compiling errors later
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Create-Template.png" alt="Create template"/>
+</p>
+
+**3. Choose `devkitARM NDS Compiler` as your project's compiler. You can uncheck the `Create "Debug" configuration` option as we don't have a compiler set up.**
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/1-Set-Proj-Compiler.png" alt="Set project compiler"/>
+</p>
+
+
