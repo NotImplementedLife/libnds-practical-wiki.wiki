@@ -1,0 +1,37 @@
+Suppose you want to emulate test a NDS ROM making use of the FAT capabilities. Normally emulating such a file will end up in a `FAT init error`, because there is no filesystem your FAT code should address to. Your only option would be running the ROM on a physical flashcard or... emulating the flashcard itself. Here's how we do it.
+
+**1. Download [this archive](https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Binaries/DeSmuMe_R4_setup.zip) which is a copy of DeSmuME 0.9.9 packed along with an R4 Wood kernel and a launch script. **
+
+**2. Unzip the archive to a folder named `DeSmuME` or something like that.**
+
+**3. Find the `bios7.bin`, `bios9.bin`, `firmware.bin` on the internet and copy them to the DeSmuME folder. You'll need the DS bios & firmware files in order to emulate the R4.
+
+**3. Double-click `run.bat`**
+
+This will create/overwrite `desmume.ini` config file telling DeSmuME to boot into the firmware. The script also automatically launches DeSmuME with the R4 Wood ROM loaded.
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/ER4-FS.png"/>
+</p>
+
+**4. In DeSmuME, go to Config -> Slot1, and select R4 from the combobox. Then click Ok.**
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/ER4-R4.png"/>
+</p>
+
+**5. Go to Config -> Emulation settings, and uncheck "Use external firmware image". A dialog box will appear informing that the ROM needs to be reset in order to let the changes take effect. Click Yes. **
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/ER4-Boot.png"/>
+</p>
+
+**6. Now DeSmuME should enter the R4 Wood menu.**
+
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/ER4-Res.png"/>
+</p>
+
+
+
+
