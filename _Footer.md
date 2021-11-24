@@ -1,1 +1,1 @@
-<b>libnds Practical wiki</b> - This is an independent work of learning and exposing the facts about NDS programming. I am not affiliated in any way with Nintendo, devkitPro organization or libnds developers. 
+<b>libnds Practical Wiki</b> - This is an independent work of learning and exposing the facts about NDS programming. I am not affiliated in any way with Nintendo, devkitPro organization or libnds developers. 
