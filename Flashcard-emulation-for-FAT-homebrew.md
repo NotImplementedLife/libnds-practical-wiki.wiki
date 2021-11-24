@@ -1,6 +1,6 @@
 Suppose you want to emulate test a NDS ROM making use of the FAT capabilities. Normally emulating such a file will end up in a `FAT init error`, because there is no filesystem your FAT code should address to. Your only option would be running the ROM on a physical flashcard or... emulating the flashcard itself. Here's how we do it.
 
-**1. Download [this archive](https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Binaries/DeSmuMe_R4_setup.zip) which is a copy of DeSmuME 0.9.9 packed along with an R4 Wood kernel and a launch script.**
+**1. Download [this archive](https://github.com/NotImplementedLife/libnds-practical-wiki/raw/master/Resources/Binaries/DeSmuMe_R4_setup.zip) which is a copy of DeSmuME 0.9.9 packed along with an R4 Wood kernel and a launch script.**
 
 **2. Unzip the archive to a folder named `DeSmuME` or something like that.**
 
