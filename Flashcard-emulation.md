@@ -32,6 +32,10 @@ This will create/overwrite `desmume.ini` config file telling DeSmuME to boot int
 <img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/ER4-Res.png"/>
 </p>
 
+In `microSD Card` you will find the contents of the R4Wood folder in the DeSmuME directory. After editing the contents of R4Wood directory, close DeSmuME and repeat the steps 4-7 in order to see the changes in the emulator. Now you can run your homebrew on PC taking advantage of the R4's FAT system.
 
+<p align="center">
+<img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/ER4-HB.png"/>
+</p>
 
 
