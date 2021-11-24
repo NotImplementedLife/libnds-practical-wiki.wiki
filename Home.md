@@ -2,7 +2,7 @@ _Note: this is a work-in-progress project and may be incomplete at the moment of
 
 _Note 2: The facts in this wiki are presented according to my own experience and my explanations may sometimes be incomplete or not totally illustrate the technical truth. An expert's opinion would be appreciated._
 
-Welcome to the libnds practical wiki!
+Welcome to the libnds Practical Wiki!
 
 This wiki is meant to put all the available Nintendo DS development resources together for those who want to learn DS programming and have no idea where to start from.
 
