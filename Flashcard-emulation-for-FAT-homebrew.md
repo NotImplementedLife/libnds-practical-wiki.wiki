@@ -38,4 +38,4 @@ In `microSD Card` you will find the contents of the R4Wood folder in the DeSmuME
 <img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/ER4-HB.png"/>
 </p>
 
-
+<b>Note:</b> The DeSmuME emulated R4 files seem to be read-only! It follows that if you attempt to write/edit a file from your homebrew, that file will only be visible during emulation, <b>no changes are made to the R4wood folder in filesystem!</b> If you want to re-use homebrew generated files before losing them, you need to reload the R4 kernel directly from the emulator (File->Open Recent-> ...\R4Wood.nds, the flashcard will restart and now you can access your created/updated files. Note that once you close your emulator, the changes will still be lost).
