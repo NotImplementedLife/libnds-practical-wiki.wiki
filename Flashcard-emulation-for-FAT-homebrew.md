@@ -20,7 +20,7 @@ This will create/overwrite `desmume.ini` config file telling DeSmuME to boot int
 <img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/ER4-Slot1-R4.png"/>
 </p>
 
-**6. Go to Config -> Emulation settings, and uncheck "Use external firmware image". A dialog box will appear informing that the ROM needs to be reset in order to let the changes take effect. Click Yes.**
+**6. Go to Config -> Emulation settings, and uncheck "Use external firmware image" (later edit: unchecking "Boot from firmware" is enough to achieve the final goal). A dialog box will appear informing that the ROM needs to be reset in order to let the changes take effect. Click Yes.**
 
 <p align="center">
 <img src="https://github.com/NotImplementedLife/libnds-practical-wiki/blob/master/Resources/Images/ER4-Boot.png"/>
