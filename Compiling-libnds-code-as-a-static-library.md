@@ -122,6 +122,8 @@ $(OUTPUT)		:	$(OFILES)   # That's all!! Seriously.
 
 ```
 
+Note that the library Makefile may raise an error if the `lib/` folder does not exist in your path. If that's the case, just manually create it manually,  `mkdir` it somewhere in the Makefile idk.
+
 
 
 
