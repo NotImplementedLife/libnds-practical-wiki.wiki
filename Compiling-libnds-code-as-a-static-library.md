@@ -1,3 +1,6 @@
+
+# Introduction
+
 You're doing the final polishes of your _Wonderful game_ you've worked on for the last months. The result is spectacular. You launch it. Your fans are astounded and you want to surprise them even more with a brand new _Wonderful game 2_, pretty much based on the same idea as your previous project, but with revolutionary graphics, more game modes, improved gameplay and other crazy stuff you can think of. 
 
 Now, there's a bit of a problem. How are you gonna do it? You can simply copy-paste your old code and change it according to your increbidle plan. Well, that's lame, isn't it? Even a caveman can do that. Plus, imagine what happens if you discover a 5☆ critical bug in your _Wonderful game_ which is implicitly present in _Wonderful game 2_ as well. You work so hard to fix the bug by editing more than 70 files in _Wonderful game_'s code, and now let's see how are you gonna do the same for the _Wonderful game 2_? Can you easily remember in which files modified what? What if in your second game you added so many things that your code becomes unrecognizable from its first state? What if you would also have to fix the same thing in _Wonderful game 3_, and _4_, and _5_ ... ?
@@ -12,7 +15,112 @@ Now I'll speak for rookies (like me) who had never had the chance to hear about 
 
 Some time ago when I was researching the matter I was too idiot to realise that libnds actually has a [library template](https://github.com/devkitPro/nds-examples/tree/master/templates/arm9lib) so I modified the Makefile myself to compile into a lib. You don't have to be that hardcore so just clone the example template and you're fine.
 
-_[TO BE CONTINUED...]_
+# Setups
+
+Imagine this simplified scenario:
+
+```
+wonderfulengine                   WonderfulGame
+╠═ include                        ╠═ source
+║  ╚═ brave_character.h           ║  ╚═ main.cpp
+╠═ lib                            ╚═ Makefile
+║  ╚═ libwonderfulengine.a       
+╠═ source                         
+║  ╚═ brave_character.cpp
+╚═ Makefile
+```
+
+where _WonderfulEngine_ uses the arm9lib as a template (from my tests the library's name must be all lowercase, otherwise can't be linked (?)). 
+
+**`wonderfulengine/include/brave_character.h`**
+```C++
+#pragma once
+int brave_character_max_hp();
+```
+
+**`wonderfulengine/source/brave_character.cpp`**
+```C++
+#include "brave_character.h"
+int brave_character_max_hp() { return 100; }
+```
+
+
+**`WonderfulGame/source/main.cpp`**
+```C++
+#include <brave_character.h>
+
+...
+
+int main() {
+    ...
+    printf("%i", brave_character_max_hp()); // prints 100 !
+    ...
+}
+```
+
+In order for this to work, you have to edit the _Wonderful game_'s **`Makefile`**:
+
+```Makefile
+
+# Define a variable containing the file path to our library.
+# This path should contain both the include/ and lib/ subdirectories
+LIBWONDERFULENGINE := /path/to/.../wonderfulengine 
+
+... # default Makefile content
+
+
+#---------------------------------------------------------------------------------
+# any extra libraries we wish to link with the project
+#---------------------------------------------------------------------------------
+
+# Here we add our library by its name starting with "-l"
+# The libraries should be declared before any of their dependencies
+# WonderfulEngine only depends on libnds, so it goes before -lnds9
+# if WonderfulEngine had any FAT file management features, the order
+# of libs would have been "-lwonderfulengine -lfat -lnds9"
+LIBS	:= -lwonderfulengine -lnds9
+#---------------------------------------------------------------------------------
+
+... # other Makefile content
+
+# Previously we have stated that our game uses WonderfulEngine, but the Makefile has no
+# idea where to take it from. Remember the library path variable from above? It's time to use it!
+
+# list of directories containing libraries, this must be the top level containing
+# include and lib
+#---------------------------------------------------------------------------------
+LIBDIRS	:=	$(LIBNDS) $(LIBWONDERFULENGINE)
+
+```
+
+These being said, your game should now run code from the WonderfulEngine library. Problem solved. Congratulations!
+
+# Extra
+
+Here I'll describe what changes to bring to the normal Makefile which generates NDS files in order to compile into a `*.a` library. This may be useful in one of the following cases:
+
+- you want to use both ARM7 and ARM9 of the DS in your library (who even does that though?)
+- you want to compile for GBA system (the process is similar to the DS, except that GBA examples don't have a library template as far as I can tell)
+- you want to use GRIT generated graphics in your library (The _arm9lib_ does not have Makefile rules for graphics, so you have two equivalent choices:
+either change the arm9lib to add rules which transform `PNG`s into binary buffers ready to load into VRAM [ _If you're experienced with Makefiles enough to get this done on the first time, then who am I to stop you?_ ], or take the Makefile from any _graphics_ example and do the following 2-lines change, assuring you can use graphics in your project and also compiling results in a library)
+
+`wonderfulengine/Makefile`
+
+```Makefile
+
+# we need to set the output to be library
+export OUTPUT	:=	$(CURDIR)/lib/libwonderfulengine.a
+# the arm9lib example uses a more generic case approach, := $(CURDIR)/lib/lib$(TARGET).a 
+# but I rewrote it in a that way for the sake of simplicity
+
+... # Makefile code
+
+#---------------------------------------------------------------------------------
+# main targets
+#---------------------------------------------------------------------------------
+$(OUTPUT)		:	$(OFILES)   # That's all!! Seriously.
+
+```
 
 
 
