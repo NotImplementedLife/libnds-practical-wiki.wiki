@@ -5,3 +5,4 @@
 - [Patater](https://patater.com/files/projects/manual/manual.html) tutorial
 - [mtheall](https://github.com/mtheall)'s [Banks Selector](https://mtheall.com/banks.html) & [VRAM Allocation Viewer](https://mtheall.com/vram.html)
 - [A guide to homebrew development for the Nintendo DS](http://osdl.sourceforge.net/main/documentation/misc/nintendo-DS/homebrew-guide/HomebrewForDS.html)
+- https://web.archive.org/web/20060319111955/http://frangoassado.org/ds/rom_spec.txt
